@@ -1,0 +1,6 @@
+{
+  "name": "Dikta",
+  "description": "Inglizcha audio scriptlarni avtomatik tahlil qiluvchi, jonli xatolarni aniqlovchi va javobni aytib qo‘ymasdan yordam beruvchi aqlli diktant daftari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
